@@ -50,7 +50,7 @@ variable "allowed_country_codes" {
   description = "List of allowed country codes"
   type        = list(string)
   default = [
-    "GB"
+    "JE", "IM", "GB"
   ]
 }
 
