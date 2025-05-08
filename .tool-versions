@@ -1,5 +1,5 @@
-poetry 1.8.4
-python 3.12.2
+poetry 1.8.5
+python 3.12.10
 terraform 1.4.5
 tflint 0.54.0
 terraform-docs 0.19.0
