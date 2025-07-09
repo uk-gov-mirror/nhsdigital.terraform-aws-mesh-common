@@ -13,7 +13,7 @@ resource "aws_cloudwatch_metric_alarm" "this" {
   for_each            = var.arns_to_protect
   alarm_name          = "mesh_shield_ddos_${var.account_name}_${var.app_name}_${each.key}"
   comparison_operator = "GreaterThanThreshold"
-  evaluation_periods  = "1"
+  evaluation_periods  = "20"
   metric_name         = "DDoSDetected"
   namespace           = "AWS/DDoSProtection"
   period              = "60"
