@@ -13,7 +13,8 @@ dirname := $(notdir $(patsubst %/,%,$(CURDIR)))
 
 install:
 	asdf install
-	poetry install --sync
+	poetry install
+	poetry sync
 	poetry run pre-commit install
 	poetry run pre-commit autoupdate
 
