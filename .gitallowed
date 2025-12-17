@@ -1,2 +1,11 @@
 token: \$\{\{ secrets.GITHUB_TOKEN \}\}
 sonar-token: \$\{\{ secrets.SONAR_TOKEN \}\}
+# Terraform test conditions
+test = "String
+test = "Bool
+# Python test dependencies
+test = \[
+# Sonar test property
+sonar\.test\.inclusions=
+# git-secrets script comment about test
+before the test to ensure
