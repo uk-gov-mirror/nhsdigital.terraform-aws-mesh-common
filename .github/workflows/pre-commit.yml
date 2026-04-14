@@ -108,7 +108,7 @@ jobs:
       - preCommitMinVersions
       - preCommitMaxVersion
       - sonar
-    if: ${{ always() && github.repository == 'NHSDigital/terraform-aws-mesh-common' && github.actor == 'dependabot[bot]' && contains(needs.*.result, 'failure') }}
+    if: ${{ always() && github.repository == 'NHSDigital/terraform-aws-mesh-common' && github.triggering_actor == 'dependabot[bot]' && contains(needs.*.result, 'failure') }}
     steps:
       - name: Slack Notification
         uses: slackapi/slack-github-action@af78098f536edbc4de71162a307590698245be95
