@@ -6,7 +6,7 @@ repos:
         language: script
         entry: ./scripts/check-secrets.sh unstaged
   - repo: https://github.com/antonbabenko/pre-commit-terraform
-    rev: v1.104.0
+    rev: 256c8be205be6ec5a8f9cbca8205b48efb2a2b8e # v1.105.0
     hooks:
       - id: terraform_fmt
       - id: terraform_validate
@@ -32,7 +32,7 @@ repos:
           - '--args=--only=terraform_standard_module_structure'
           - '--args=--only=terraform_workspace_remote'
   - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v6.0.0
+    rev: f1dff44d3a9ae852957f34def96390f28719c232 # v6.0.0
     hooks:
       - id: check-merge-conflict
         name: Check for merge conflicts
