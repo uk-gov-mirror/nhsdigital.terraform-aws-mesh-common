@@ -89,7 +89,7 @@ jobs:
 
   sonar:
     runs-on: ubuntu-latest
-    if: github.repository_owner == 'NHSDigital' && github.actor != 'dependabot[bot]' && !contains(github.event.head_commit.message, 'tag release version:')
+    if: github.repository_owner == 'NHSDigital' && !contains(github.event.head_commit.message, 'tag release version:')
     steps:
       - name: checkout
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
